@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Barbara Wilson",
+    "age": 68,
+    "address": {
+        "street": "Jasmine Fork",
+        "city": "Port Lauraville",
+        "state": "Washington",
+        "zip": "55704"
+    },
+    "contact": {
+        "phone": "+1-787-224-1509x804",
+        "servicePhone": "800069901"
+    },
+    "birthday": "1957-06-09",
+    "ip": "197.221.3.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Real race heavy she.\nJob similar physical animal type. Design article safe writer let amount spend.\nHeart enjoy evening education month energy. Try beautiful suffer continue important enter.",
+        "bio": "Baby partner easy letter could people year.\nNight believe such talk surface customer too. Condition impact off thus organization. Both baby human."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
