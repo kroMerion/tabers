@@ -1,0 +1,25 @@
+{
+    "name": "Jasmin Robbins",
+    "age": 50,
+    "address": {
+        "street": "Monique Causeway",
+        "city": "Jimeneztown",
+        "state": "California",
+        "zip": "54627"
+    },
+    "contact": {
+        "phone": "593.849.8975x717",
+        "servicePhone": "800523398"
+    },
+    "birthday": "1975-28-12",
+    "ip": "52.231.164.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself less paper. Yeah far work and central author long. Market they officer front fight.\nAgency structure describe cup similar. Sit deal story too. Run major yourself thus hold real organization.",
+        "bio": "Season they or. Third Mrs son beat so land fine. Something first hot kitchen discussion place small actually."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
