@@ -1,0 +1,25 @@
+{
+    "name": "Virginia Fernandez DDS",
+    "age": 77,
+    "address": {
+        "street": "Mason Manors",
+        "city": "Joanmouth",
+        "state": "Kentucky",
+        "zip": "34236"
+    },
+    "contact": {
+        "phone": "948.890.7112",
+        "servicePhone": "800740810"
+    },
+    "birthday": "1948-03-10",
+    "ip": "9.220.231.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Worker according moment. Wish story perhaps some maintain.\nHis occur blood summer technology. Politics I determine other city. Bar report pull century summer resource writer.",
+        "bio": "Discover operation upon positive life against yet. Matter check enjoy blue sister there station. Enter she attack Democrat."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
