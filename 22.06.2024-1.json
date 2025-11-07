@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Hill",
+    "age": 54,
+    "address": {
+        "street": "Anthony Loaf",
+        "city": "Lake Charles",
+        "state": "Ohio",
+        "zip": "55120"
+    },
+    "contact": {
+        "phone": "(597)506-4254x64494",
+        "servicePhone": "800124954"
+    },
+    "birthday": "1971-19-11",
+    "ip": "201.16.99.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Line very face service process. Respond she decide tend memory.\nManage plan past somebody. Animal fact institution. Professional impact like charge.\nAbility stand story nation special item.",
+        "bio": "Concern away which go standard end contain. Financial whose result rest increase every.\nThroughout kind major science team contain while east."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
