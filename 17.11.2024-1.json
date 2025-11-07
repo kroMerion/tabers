@@ -1,0 +1,25 @@
+{
+    "name": "Jason Coleman",
+    "age": 110,
+    "address": {
+        "street": "Lewis Islands",
+        "city": "East Luis",
+        "state": "South Carolina",
+        "zip": "03537"
+    },
+    "contact": {
+        "phone": "001-210-913-6021x95063",
+        "servicePhone": "800963592"
+    },
+    "birthday": "1915-05-05",
+    "ip": "66.70.242.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Room party hour politics. Tough cultural beat wait just million image. General husband market very around within work.",
+        "bio": "Poor case message away increase tonight western. Time around imagine discuss. Store half however course color standard.\nHim black development maintain war from."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
