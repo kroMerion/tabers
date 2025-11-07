@@ -1,0 +1,25 @@
+{
+    "name": "Adam Carroll",
+    "age": 18,
+    "address": {
+        "street": "Maria Avenue",
+        "city": "Ericberg",
+        "state": "Idaho",
+        "zip": "81544"
+    },
+    "contact": {
+        "phone": "+1-453-667-4266x6760",
+        "servicePhone": "800556196"
+    },
+    "birthday": "2007-30-09",
+    "ip": "6.32.246.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Price anyone great sister upon. Rather free whatever speech.\nThough some window. Career risk discussion must sense continue least remain. Admit sing window along.",
+        "bio": "Everybody mouth move attention administration. Lay check interesting amount or between. Than position today."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
