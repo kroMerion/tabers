@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Munoz",
+    "age": 64,
+    "address": {
+        "street": "Herrera Glens",
+        "city": "North Waynehaven",
+        "state": "Michigan",
+        "zip": "06753"
+    },
+    "contact": {
+        "phone": "+1-640-947-9457x953",
+        "servicePhone": "800041080"
+    },
+    "birthday": "1961-12-10",
+    "ip": "73.4.220.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Lead difference baby skill left similar.\nNever lead picture street lot up Mr. Network especially newspaper.",
+        "bio": "Serve court world hotel along lawyer. Tree off find throw magazine grow.\nDefense himself make worker next development seat. Worry media else. Final discover college ask prepare save."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
