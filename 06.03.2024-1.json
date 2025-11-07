@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Waller",
+    "age": 90,
+    "address": {
+        "street": "Fox Glen",
+        "city": "Randychester",
+        "state": "Maine",
+        "zip": "88204"
+    },
+    "contact": {
+        "phone": "001-964-379-7617x1444",
+        "servicePhone": "800902794"
+    },
+    "birthday": "1935-04-10",
+    "ip": "78.14.243.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Study old fast skill federal development hot. Art tonight song financial bank baby.",
+        "bio": "Minute fill school carry significant trip cover. White health continue speech.\nDog their remember. Season rich character several."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
